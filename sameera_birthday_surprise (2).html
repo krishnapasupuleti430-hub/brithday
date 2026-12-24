@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f4">
+<title>Sameera — A Day Made for You ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap');
+:root{--ink:#563647;--rose:#e77f9b;--pink:#f8cbd6;--deep:#9f526e;--cream:#fffaf5;--lav:#e9ddf4;--gold:#c99a58}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background:#fff7f7;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 12% 10%,#ffe0e8 0,transparent 35%),radial-gradient(ellipse at 90% 30%,#e9def8 0,transparent 34%),linear-gradient(135deg,#fff9f4,#fff0f4 55%,#f7effb)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.25;background-image:radial-gradient(#c77b91 0.6px,transparent .6px);background-size:20px 20px}
+a,button{font:inherit}
+.topbar{width:min(1180px,90%);margin:auto;padding:26px 0;display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:#966b7d}
+.brand{font-family:'Playfair Display',serif;font-size:17px;letter-spacing:.5px;text-transform:none;color:var(--deep)}
+.hero{width:min(1180px,90%);min-height:calc(100svh - 78px);margin:auto;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:35px;padding:35px 0 90px}
+.hero-copy{padding:35px 0;position:relative;z-index:1}
+.overline{display:flex;align-items:center;gap:12px;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--deep);font-weight:700}
+.overline:before{content:"";width:35px;height:1px;background:var(--gold)}
+h1{font:500 clamp(64px,9vw,118px)/.98 'Playfair Display',serif;letter-spacing:-4px;margin:28px 0 22px;color:#75485c}
+h1 span{display:block;color:var(--rose);font-style:italic}
+.hero-text{max-width:510px;color:#896b79;font-size:17px;line-height:1.9;margin:0 0 34px}
+.cta{border:0;border-radius:50px;padding:17px 28px;background:linear-gradient(110deg,#e98da7,#d77c9b);color:white;box-shadow:0 12px 28px #d77c9b55;cursor:pointer;font-weight:700;letter-spacing:.5px;transition:.25s}
+.cta:hover{transform:translateY(-3px);box-shadow:0 17px 32px #d77c9b66}
+.hero-art{min-height:560px;position:relative;display:grid;place-items:center}
+.orbit{width:min(440px,80vw);aspect-ratio:1;border-radius:50%;position:relative;display:grid;place-items:center;background:radial-gradient(circle at 35% 28%,#fff 0,#ffe6ed 35%,#f4c8d8 68%,#e9cce9 100%);box-shadow:inset -20px -25px 60px #c987a533,0 30px 70px #c18ca433;border:1px solid #fff}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #fff9;border-radius:50%;inset:22px}
+.orbit:after{inset:43px;border-color:#fff8}
+.big-heart{font-size:clamp(115px,18vw,190px);color:#e889a5;text-shadow:0 16px 28px #b75f7b44;animation:heartbeat 2.2s ease-in-out infinite}
+.float{position:absolute;display:grid;place-items:center;border-radius:50%;background:#fff9f6;box-shadow:0 12px 35px #9b617522;color:#d77c9b}
+.f1{width:76px;height:76px;top:10%;left:3%;font-size:32px}.f2{width:60px;height:60px;right:1%;top:20%;font-size:25px}.f3{width:90px;height:90px;bottom:8%;left:5%;font-size:36px}.f4{width:54px;height:54px;bottom:12%;right:6%;font-size:24px}
+.date-pill{position:absolute;bottom:7%;left:50%;transform:translateX(-50%);white-space:nowrap;background:#fffdf8;padding:13px 22px;border-radius:40px;box-shadow:0 8px 25px #9b617522;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#9c6d7e}
+section{padding:105px 5%;position:relative}
+.section-inner{max-width:850px;margin:auto;text-align:center}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#b27c8e;font-weight:700;margin-bottom:20px}
+h2{font:500 clamp(39px,6vw,66px)/1.12 'Playfair Display',serif;color:#75485c;margin:0 0 25px}
+h2 em{color:var(--rose);font-weight:400}
+.lead{font-size:18px;line-height:2;color:#896b79;max-width:720px;margin:0 auto}
+.note-section{background:linear-gradient(135deg,#f9e3eaee,#f2e9f8ee);border-top:1px solid #fff;border-bottom:1px solid #fff}
+.note-card{max-width:780px;margin:45px auto 0;padding:clamp(30px,6vw,65px);background:#fffdf9;border:1px solid #fff;border-radius:8px;box-shadow:0 25px 70px #9d6e8020;position:relative;text-align:left}
+.note-card:before{content:"";position:absolute;inset:12px;border:1px solid #efd8df;pointer-events:none}
+.note-card .salute{font:italic 28px 'Playfair Display',serif;color:#c47d94;margin-bottom:24px}
+.note-card p{font:17px/2 'Playfair Display',serif;color:#765c68;margin:0 0 17px}
+.note-card .closing{font:italic 25px 'Great Vibes',cursive;color:#b45f7c;text-align:right;margin-top:32px}
+.divider{width:55px;height:1px;background:var(--gold);margin:28px auto}
+.wishes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:58px auto 0;text-align:left;position:relative;max-width:960px}
+.wishes:before{content:"";position:absolute;left:12%;right:12%;top:39px;height:1px;background:linear-gradient(90deg,#e7b5c4,#c9addb,#e7b5c4);z-index:0}
+.wish{min-height:300px;position:relative;overflow:hidden;padding:30px 25px 27px;border:1px solid #fff;border-radius:22px;background:linear-gradient(155deg,#fffefaed,#fff8f9e8);box-shadow:0 18px 45px #b47e901b;transition:transform .35s ease,box-shadow .35s ease;z-index:1}
+.wish:nth-child(2){transform:translateY(20px);background:linear-gradient(155deg,#fffdfb,#f8f0fb)}
+.wish:hover{transform:translateY(-8px);box-shadow:0 24px 55px #b47e9030}
+.wish:nth-child(2):hover{transform:translateY(10px)}
+.wish:after{content:attr(data-number);position:absolute;right:13px;bottom:-35px;font:700 150px/.9 'Playfair Display',serif;color:#e8c7d2;opacity:.22;pointer-events:none}
+.wish-top{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1;margin-bottom:28px}
+.wish .ico{width:58px;height:58px;display:grid;place-items:center;border-radius:50%;font-size:27px;background:linear-gradient(145deg,#fff,#f8e2e9);box-shadow:0 8px 20px #b47e9020}
+.wish:nth-child(2) .ico{background:linear-gradient(145deg,#fff,#eee3f7)}
+.wish:nth-child(3) .ico{background:linear-gradient(145deg,#fff,#f8e8df)}
+.wish-tag{font-size:9px;letter-spacing:1.7px;text-transform:uppercase;color:#b17d90;font-weight:700}
+.wish h3{font:500 25px/1.2 'Playfair Display',serif;margin:0 0 13px;color:#805267;position:relative;z-index:1}
+.wish p{font-size:13px;line-height:1.85;color:#987987;margin:0;position:relative;z-index:1}
+.wish-foot{margin-top:22px;padding-top:15px;border-top:1px solid #efdfe4;color:#bd8295;font:italic 15px 'Playfair Display',serif;position:relative;z-index:1}
+.wish-intro{margin:14px auto 0;color:#a17d8d;font:italic 17px 'Playfair Display',serif}
+@media(max-width:760px){.wishes{grid-template-columns:1fr;gap:17px;max-width:460px}.wishes:before{display:none}.wish,.wish:nth-child(2){min-height:0;transform:none}.wish:nth-child(2):hover{transform:translateY(-8px)}}
+.final-section{padding:120px 5% 130px;background:radial-gradient(ellipse at center,#f9dce7 0,#f5eaf5 48%,#fff8f5 100%);text-align:center}
+.final-love{font:clamp(60px,11vw,112px)/1.1 'Great Vibes',cursive;color:#c96889;margin:15px 0 20px}
+.final-sub{font:17px/1.8 'Playfair Display',serif;color:#896b79}
+.signature{font:32px 'Great Vibes',cursive;color:#a45d79;margin-top:28px}
+footer{text-align:center;padding:25px;color:#a98794;font-size:10px;letter-spacing:2px;text-transform:uppercase;background:#fff8f7}
+.reveal{opacity:0;transform:translateY(25px);transition:all .9s ease}.reveal.visible{opacity:1;transform:none}
+.confetti{position:fixed;top:-20px;z-index:9;pointer-events:none;animation:drop linear forwards}
+@keyframes heartbeat{0%,100%{transform:scale(1)}12%{transform:scale(1.09)}24%{transform:scale(1)}36%{transform:scale(1.06)}}
+@keyframes drop{to{transform:translateY(110vh) rotate(520deg);opacity:0}}
+@media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center;gap:0;padding-top:20px;min-height:auto}.hero-copy{padding:55px 0 5px}.overline{justify-content:center}.hero-text{margin-left:auto;margin-right:auto}.hero-art{min-height:390px}.orbit{width:min(340px,78vw)}.f1{left:0}.f2{right:0}.f3{left:0}.f4{right:0}section{padding:78px 6%}.wishes{grid-template-columns:1fr}.note-card{padding:30px 25px}.note-card p{font-size:16px}.topbar{font-size:9px;letter-spacing:1.4px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="brand">A little something ♡</div><div>December 25 · For Sameera</div></header>
+<main>
+<section class="hero">
+ <div class="hero-copy">
+  <div class="overline">A special day for a special soul</div>
+  <h1>Dear <span>Sameera,</span></h1>
+  <p class="hero-text">If today feels a little brighter, maybe it's because the world is celebrating the day someone as wonderful as you came into it. This little corner of the internet is just for you.</p>
+  <button class="cta" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Open your birthday letter&nbsp; ♡</button>
+ </div>
+ <div class="hero-art" aria-label="Decorative heart">
+  <div class="orbit"><div class="big-heart">♥</div></div>
+  <div class="float f1">✿</div><div class="float f2">✧</div><div class="float f3">♡</div><div class="float f4">✦</div>
+  <div class="date-pill">25 December · Your day to shine</div>
+ </div>
+</section>
+<section class="note-section" id="letter">
+ <div class="section-inner reveal">
+  <div class="eyebrow">A few words from my heart</div>
+  <h2>Today, the celebration is <em>you.</em></h2>
+  <p class="lead">Some people are simply unforgettable. Not because they try to be, but because there's something in the way they smile, speak, and make little moments feel special. You have that kind of presence, Sameera.</p>
+  <div class="note-card">
+   <div class="salute">My dear Sameera,</div>
+   <p>Happy Birthday! ♡</p>
+   <p>Before anything else, I want you to know this: I hope you never forget how much you matter. Not because of what you achieve, not because of what you do for anyone, but simply because you are you. I hope this year gives you more reasons to believe in yourself, more courage to follow your dreams, and more moments where you look at your life and feel proud of how far you have come.</p>
+   <p>I know life doesn't always make things easy. There may be days when everything feels heavy, when plans don't work out, when you question your own strength, or when the future seems further away than you imagined. When those days arrive, please don't mistake a difficult chapter for the whole story. You are allowed to pause, breathe, begin again, and take your time. A slow step is still a step forward. I truly hope the hard days become lighter and that you find the strength to keep choosing the life you dream about.</p>
+   <p>There is one personal moment I want to share with you, gently. At Tirumala, I took 1,150 steps on my knees, carrying a prayer for you in my heart. It was something I chose to do quietly, because wishing good things for you mattered to me. I don't share this as a favour to be repaid, or as a reason for you to feel you owe me anything. It was simply a sincere moment in my own journey — a way of asking that life brings you happiness, strength, and beautiful days ahead. Whatever you choose and wherever life takes you, that wish remains just that: a wish from my heart for your well-being.</p>
+   <p>There is something I want to share about me, too. I am on a journey — a dream that asks for patience, discipline, courage, and a thousand little steps that nobody may ever notice. Some days the road feels long; some days I have to gather myself and start again. But I keep moving, learning, and building, because I believe a meaningful life is made by the choices we make when the easy option is to give up.</p>
+   <p>And somewhere along that journey, the thought of sharing the beautiful parts of life with someone who truly understands the effort, the hopes, and the heart behind it means a lot to me. I don't want to make promises just to sound impressive, or ask you to believe in words alone. I would rather let time, consistency, and the way I live show you what is real. I want the people close to me to grow, dream boldly, and feel that their own ambitions matter just as much as mine.</p>
+   <p>If our paths ever move closer, I hope it is because we both choose it freely — with honesty, care, and the excitement of discovering what we could build together. I would love for you to be part of the good moments, the lessons, the laughter, and even the ordinary days that become special simply because they are shared. And if you choose to walk beside me, I hope you never feel you have to leave your own dreams behind. I would want to cheer for those, too.</p>
+   <p>So here is my birthday wish for you: don't make yourself smaller, don't let a hard season convince you that your dreams are too big, and don't keep postponing the things that make your heart feel alive. Take that first step. Then another. You don't need to have the whole road figured out to begin. There is so much ahead of you, Sameera, and I hope you give yourself the chance to discover it.</p>
+   <p>Thank you for being someone who has made me want to put a little more thought into a simple birthday wish. I made this page because an ordinary message didn't feel like enough for today. I hope it brings a smile to your face and reminds you that someone is wishing you a future as beautiful as the person you are.</p>
+   <p>Keep shining in your own way. Keep becoming. And whatever this next chapter holds, I hope it brings you genuine happiness, peace, confidence, and people who show up for you with sincerity.</p>
+   <div class="closing">With love and warm wishes,</div>
+   <div class="closing" style="font-size:39px;margin-top:0">Krishna ♡</div>
+  </div>
+ </div>
+</section>
+<section>
+ <div class="section-inner reveal">
+  <div class="eyebrow">A little wish for your year</div>
+  <h2>May life unfold in <em>beautiful ways.</em></h2>
+  <p class="lead">Sameera, I hope this next chapter feels like a collection of moments you once wished for — and a few wonderful surprises you never saw coming.</p>
+  <div class="wish-intro">Three little wishes I'm sending into your new year…</div>
+  <div class="wishes">
+   <div class="wish" data-number="01">
+    <div class="wish-top"><div class="ico">🌷</div><span class="wish-tag">For your heart</span></div>
+    <h3>Happiness in the little things</h3>
+    <p>May you find laughter in ordinary afternoons, comfort in the people who truly care, and beautiful reasons to smile even on days that begin quietly.</p>
+    <div class="wish-foot">May joy find you often.</div>
+   </div>
+   <div class="wish" data-number="02">
+    <div class="wish-top"><div class="ico">✨</div><span class="wish-tag">For your dreams</span></div>
+    <h3>The courage to become</h3>
+    <p>May every challenge teach you something, every setback make you wiser, and every small step bring you closer to the future you imagine for yourself.</p>
+    <div class="wish-foot">Keep going. Your story is unfolding.</div>
+   </div>
+   <div class="wish" data-number="03">
+    <div class="wish-top"><div class="ico">🦋</div><span class="wish-tag">For your soul</span></div>
+    <h3>A peace that feels like home</h3>
+    <p>May you feel seen without having to explain everything, appreciated without having to ask, and surrounded by kindness that feels honest and steady.</p>
+    <div class="wish-foot">You deserve softness, too.</div>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="final-section">
+ <div class="section-inner reveal">
+  <div class="eyebrow">One last thing, Sameera</div>
+  <div class="final-love">Love you, Sameera.</div>
+  <p class="final-sub">I hope this little surprise made you smile.<br>Have the most beautiful birthday. You deserve it. ♡</p>
+  <div class="signature">From Krishna</div>
+  <div class="divider"></div>
+  <button class="cta" onclick="celebrate()">Make a birthday wish ✨</button>
+ </div>
+</section>
+</main>
+<footer>CREATED WITH LOVE · JUST FOR SAMEERA · 25.12</footer>
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+function celebrate(){
+ const symbols=['✦','♡','✧','✿','♥','✨'];
+ for(let i=0;i<65;i++){
+  const el=document.createElement('span');el.className='confetti';el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  el.style.left=Math.random()*100+'vw';el.style.color=['#d77c9b','#c99a58','#b99bd6','#eaa9b8'][Math.floor(Math.random()*4)];
+  el.style.fontSize=(12+Math.random()*22)+'px';el.style.animationDuration=(3+Math.random()*4)+'s';el.style.animationDelay=(Math.random()*1.2)+'s';
+  document.body.appendChild(el);setTimeout(()=>el.remove(),8000);
+ }
+}
+</script>
+</body>
+</html>
